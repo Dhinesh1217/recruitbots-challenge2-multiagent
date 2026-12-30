@@ -9,3 +9,4 @@
 2026-12-30 18:31:32,485 HTTP Request: GET http://testserver/runs/12c6bf8c6d0c "HTTP/1.1 200 OK"
 2026-12-30 18:31:32,498 HTTP Request: POST http://testserver/documents "HTTP/1.1 200 OK"
 2026-12-30 18:31:32,504 HTTP Request: GET http://testserver/metrics "HTTP/1.1 200 OK"
+2026-12-30 18:33:34,096 research run=ffc57c9fc43c status=completed latency_ms=4.4
