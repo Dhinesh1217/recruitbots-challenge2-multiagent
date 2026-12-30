@@ -1,0 +1,90 @@
+[
+  {
+    "id": "src-python-1",
+    "reliability": 0.95,
+    "source_type": "documentation",
+    "text": "Python is widely used for backend development because of its simple syntax and large ecosystem. FastAPI is a modern Python web framework that uses type hints and Pydantic for validation and generates OpenAPI documentation automatically. FastAPI supports async endpoints, which helps handle many concurrent requests.",
+    "title": "Python for Backend Development",
+    "topic": "python backend fastapi"
+  },
+  {
+    "id": "src-python-2",
+    "reliability": 0.75,
+    "source_type": "blog",
+    "text": "FastAPI performance depends on async I/O, database queries, and deployment workers. Blocking code inside async endpoints can slow the whole application. Uvicorn workers and connection pooling help scale FastAPI services.",
+    "title": "FastAPI Performance Notes",
+    "topic": "python backend fastapi performance"
+  },
+  {
+    "id": "src-ai-1",
+    "reliability": 0.93,
+    "source_type": "documentation",
+    "text": "Retrieval Augmented Generation, or RAG, combines document retrieval with a language model. The system first retrieves relevant chunks from a document store, then passes those chunks as context to the model. RAG reduces unsupported claims because answers can cite retrieved evidence.",
+    "title": "Introduction to RAG",
+    "topic": "rag retrieval augmented generation llm"
+  },
+  {
+    "id": "src-ai-2",
+    "reliability": 0.9,
+    "source_type": "research",
+    "text": "Multi-agent AI systems split work between specialized agents such as a researcher, analyst, critic, and report generator. Each agent has a clear role, shared memory passes context between steps, and a critic agent checks claims against evidence before the final report.",
+    "title": "Multi-Agent AI Systems Overview",
+    "topic": "multi agent ai research decision"
+  },
+  {
+    "id": "src-ai-3",
+    "reliability": 0.88,
+    "source_type": "research",
+    "text": "Automated evaluation of LLM outputs can check factuality by verifying each claim against cited sources, relevance by comparing the answer to the question, and quality by checking structure and completeness. Human approval is recommended for high-impact decisions.",
+    "title": "Evaluating LLM Outputs",
+    "topic": "llm evaluation factuality citations"
+  },
+  {
+    "id": "src-cloud-1",
+    "reliability": 0.92,
+    "source_type": "documentation",
+    "text": "Cloud platforms provide compute, storage, databases, and monitoring as managed services. Scaling an API usually means adding workers or instances, using load balancing, caching frequent data, and monitoring latency and errors.",
+    "title": "Cloud Basics for Developers",
+    "topic": "cloud azure deployment scaling"
+  },
+  {
+    "id": "src-data-1",
+    "reliability": 0.85,
+    "source_type": "tutorial",
+    "text": "SQL is used to query structured data in tables. JOIN combines rows from multiple tables, GROUP BY aggregates rows for summaries, and HAVING filters groups after aggregation. Indexes speed up frequent queries but add write overhead.",
+    "title": "SQL for Data Analysis",
+    "topic": "sql data analysis joins group by"
+  },
+  {
+    "id": "src-remote-1",
+    "reliability": 0.8,
+    "source_type": "research",
+    "text": "Studies on remote work show mixed results: focused individual work often improves, while spontaneous collaboration can decrease. Clear written communication, defined goals, and regular check-ins improve remote team outcomes.",
+    "title": "Remote Work Productivity Study",
+    "topic": "remote work productivity decision"
+  },
+  {
+    "title": "Team Notes (part 1)",
+    "text": "Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear writte",
+    "source_type": "user_document",
+    "reliability": 0.7,
+    "topic": "remote work",
+    "id": "user-9"
+  },
+  {
+    "title": "Team Notes (part 2)",
+    "text": "n communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work n",
+    "source_type": "user_document",
+    "reliability": 0.7,
+    "topic": "remote work",
+    "id": "user-10"
+  },
+  {
+    "title": "Team Notes (part 3)",
+    "text": "eeds clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. Remote work needs clear written communication. ",
+    "source_type": "user_document",
+    "reliability": 0.7,
+    "topic": "remote work",
+    "id": "user-11"
+  }
+]

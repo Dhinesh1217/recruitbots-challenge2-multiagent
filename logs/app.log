@@ -1,0 +1,11 @@
+2026-12-30 18:31:32,422 HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,439 research run=0c5c9eae2812 status=completed latency_ms=2.83
+2026-12-30 18:31:32,442 HTTP Request: POST http://testserver/research "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,455 research run=423cfc084e60 status=completed latency_ms=1.75
+2026-12-30 18:31:32,457 HTTP Request: POST http://testserver/research "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,466 research run=12c6bf8c6d0c status=pending_approval latency_ms=1.74
+2026-12-30 18:31:32,468 HTTP Request: POST http://testserver/research "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,478 HTTP Request: POST http://testserver/runs/12c6bf8c6d0c/approve "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,485 HTTP Request: GET http://testserver/runs/12c6bf8c6d0c "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,498 HTTP Request: POST http://testserver/documents "HTTP/1.1 200 OK"
+2026-12-30 18:31:32,504 HTTP Request: GET http://testserver/metrics "HTTP/1.1 200 OK"

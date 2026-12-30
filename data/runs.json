@@ -1,0 +1,251 @@
+{
+  "0c5c9eae2812": {
+    "run_id": "0c5c9eae2812",
+    "topic": "RAG for AI applications",
+    "question": "Should we use RAG to reduce unsupported claims in LLM answers?",
+    "status": "completed",
+    "high_impact": false,
+    "sufficient_evidence": true,
+    "confidence": 0.602,
+    "recommendation": "Evidence supports proceeding, with normal review.",
+    "report_markdown": "# Decision Report: RAG for AI applications\n\n**Question:** Should we use RAG to reduce unsupported claims in LLM answers?\n\n## Key findings (with citations)\n\n- RAG reduces unsupported claims because answers can cite retrieved evidence. [1]\n- Automated evaluation of LLM outputs can check factuality by verifying each claim against cited sources, relevance by comparing the answer to the question, and quality by checking structure and completeness. [2]\n\n## Sources\n\n[1] Introduction to RAG (src-ai-1, reliability 0.93)\n[2] Evaluating LLM Outputs (src-ai-3, reliability 0.88)\n\n## Recommendation\n\nEvidence supports proceeding, with normal review.\n\n**Confidence:** 0.602",
+    "citations": [
+      {
+        "n": 1,
+        "source_id": "src-ai-1",
+        "title": "Introduction to RAG"
+      },
+      {
+        "n": 2,
+        "source_id": "src-ai-3",
+        "title": "Evaluating LLM Outputs"
+      }
+    ],
+    "evaluation": {
+      "factuality": 0.667,
+      "relevance": 0.201,
+      "avg_source_reliability": 0.903,
+      "unsupported_claims_removed": 1
+    },
+    "steps": [
+      {
+        "agent": "researcher",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 2.26,
+        "token_estimate": 1
+      },
+      {
+        "agent": "analyst",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.37,
+        "token_estimate": 212
+      },
+      {
+        "agent": "critic",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.02,
+        "token_estimate": 212
+      },
+      {
+        "agent": "report_generator",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.03,
+        "token_estimate": 378
+      }
+    ],
+    "tool_attempts": [
+      "web_search attempt 1: failed (web search tool disabled (offline mode))",
+      "web_search attempt 2: failed (web search tool disabled (offline mode))"
+    ],
+    "fallback_used": true,
+    "latency_ms": 2.83
+  },
+  "423cfc084e60": {
+    "run_id": "423cfc084e60",
+    "topic": "Underwater basket weaving on Mars",
+    "question": "What is the best technique for Martian underwater basket weaving?",
+    "status": "completed",
+    "high_impact": false,
+    "sufficient_evidence": false,
+    "confidence": 0.0,
+    "recommendation": "Do not decide yet - collect more evidence.",
+    "report_markdown": "# Decision Report: Underwater basket weaving on Mars\n\n**Question:** What is the best technique for Martian underwater basket weaving?\n\n## Finding\n\nInsufficient evidence in the available sources to answer this question safely. No unsupported claims are made. Please add more documents (POST /documents) or enable web search.\n",
+    "citations": [],
+    "evaluation": {
+      "factuality": 0.0,
+      "relevance": 0.0,
+      "avg_source_reliability": 0.0,
+      "unsupported_claims_removed": 0
+    },
+    "steps": [
+      {
+        "agent": "researcher",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 1.68,
+        "token_estimate": 1
+      },
+      {
+        "agent": "analyst",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.0,
+        "token_estimate": 1
+      },
+      {
+        "agent": "critic",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.01,
+        "token_estimate": 1
+      },
+      {
+        "agent": "report_generator",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.01,
+        "token_estimate": 81
+      }
+    ],
+    "tool_attempts": [
+      "web_search attempt 1: failed (web search tool disabled (offline mode))",
+      "web_search attempt 2: failed (web search tool disabled (offline mode))"
+    ],
+    "fallback_used": true,
+    "latency_ms": 1.75
+  },
+  "12c6bf8c6d0c": {
+    "run_id": "12c6bf8c6d0c",
+    "topic": "Remote work decision",
+    "question": "Should our team move to remote work for productivity?",
+    "status": "approved",
+    "high_impact": true,
+    "sufficient_evidence": true,
+    "confidence": 0.85,
+    "recommendation": "Evidence supports proceeding, with normal review.",
+    "report_markdown": "# Decision Report: Remote work decision\n\n**Question:** Should our team move to remote work for productivity?\n\n## Key findings (with citations)\n\n- Studies on remote work show mixed results: focused individual work often improves, while spontaneous collaboration can decrease. [1]\n- Multi-agent AI systems split work between specialized agents such as a researcher, analyst, critic, and report generator. [2]\n\n## Sources\n\n[1] Remote Work Productivity Study (src-remote-1, reliability 0.8)\n[2] Multi-Agent AI Systems Overview (src-ai-2, reliability 0.9)\n\n## Recommendation\n\nEvidence supports proceeding, with normal review.\n\n**Confidence:** 0.85\n\n> Human-in-the-loop: this is a high-impact decision. Report status is pending_approval until a human approves it.",
+    "citations": [
+      {
+        "n": 1,
+        "source_id": "src-remote-1",
+        "title": "Remote Work Productivity Study"
+      },
+      {
+        "n": 2,
+        "source_id": "src-ai-2",
+        "title": "Multi-Agent AI Systems Overview"
+      }
+    ],
+    "evaluation": {
+      "factuality": 1.0,
+      "relevance": 0.373,
+      "avg_source_reliability": 0.85,
+      "unsupported_claims_removed": 0
+    },
+    "steps": [
+      {
+        "agent": "researcher",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 1.48,
+        "token_estimate": 1
+      },
+      {
+        "agent": "analyst",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.11,
+        "token_estimate": 136
+      },
+      {
+        "agent": "critic",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.02,
+        "token_estimate": 136
+      },
+      {
+        "agent": "report_generator",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.02,
+        "token_estimate": 325
+      }
+    ],
+    "tool_attempts": [
+      "web_search attempt 1: failed (web search tool disabled (offline mode))",
+      "web_search attempt 2: failed (web search tool disabled (offline mode))"
+    ],
+    "fallback_used": true,
+    "latency_ms": 1.74
+  },
+  "ffc57c9fc43c": {
+    "run_id": "ffc57c9fc43c",
+    "topic": "RAG for AI applications",
+    "question": "Should we use RAG to reduce unsupported claims?",
+    "status": "completed",
+    "high_impact": false,
+    "sufficient_evidence": true,
+    "confidence": 0.915,
+    "recommendation": "Evidence supports proceeding, with normal review.",
+    "report_markdown": "# Decision Report: RAG for AI applications\n\n**Question:** Should we use RAG to reduce unsupported claims?\n\n## Key findings (with citations)\n\n- RAG reduces unsupported claims because answers can cite retrieved evidence. [1]\n- Each agent has a clear role, shared memory passes context between steps, and a critic agent checks claims against evidence before the final report. [2]\n\n## Sources\n\n[1] Introduction to RAG (src-ai-1, reliability 0.93)\n[2] Multi-Agent AI Systems Overview (src-ai-2, reliability 0.9)\n\n## Recommendation\n\nEvidence supports proceeding, with normal review.\n\n**Confidence:** 0.915",
+    "citations": [
+      {
+        "n": 1,
+        "source_id": "src-ai-1",
+        "title": "Introduction to RAG"
+      },
+      {
+        "n": 2,
+        "source_id": "src-ai-2",
+        "title": "Multi-Agent AI Systems Overview"
+      }
+    ],
+    "evaluation": {
+      "factuality": 1.0,
+      "relevance": 0.226,
+      "avg_source_reliability": 0.915,
+      "unsupported_claims_removed": 0
+    },
+    "steps": [
+      {
+        "agent": "researcher",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 3.7,
+        "token_estimate": 1
+      },
+      {
+        "agent": "analyst",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.45,
+        "token_estimate": 126
+      },
+      {
+        "agent": "critic",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.04,
+        "token_estimate": 126
+      },
+      {
+        "agent": "report_generator",
+        "status": "ok",
+        "error": null,
+        "latency_ms": 0.04,
+        "token_estimate": 275
+      }
+    ],
+    "tool_attempts": [
+      "web_search attempt 1: failed (web search tool disabled (offline mode))",
+      "web_search attempt 2: failed (web search tool disabled (offline mode))"
+    ],
+    "fallback_used": true,
+    "latency_ms": 4.4
+  }
+}
